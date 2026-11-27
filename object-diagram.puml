@@ -1,0 +1,35 @@
+
+@startuml
+
+object "author1 : Author" as author1
+object "author2 : Author" as author2
+
+object "book : Book" as book
+
+object "copy1 : Copy" as copy1
+object "copy2 : Copy" as copy2
+
+object "student : StudentMember" as student
+object "teacher : TeacherMember" as teacher
+
+object "loan1 : Loan" as loan1
+object "loan2 : Loan" as loan2
+
+object "reservation : Reservation" as reservation
+
+author1 -- book
+author2 -- book
+
+book -- copy1
+book -- copy2
+
+student -- loan1
+student -- loan2
+
+loan1 -- copy1
+loan2 -- copy2
+
+teacher -- reservation
+reservation -- book
+
+@enduml
