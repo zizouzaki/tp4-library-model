@@ -34,16 +34,14 @@ public class Book {
         }
     }
 
-    public List<Author> getAuthors() {
-        return Collections.unmodifiableList(authors);
-    }
-
     void addCopy(Copy copy) {
         copies.add(copy);
     }
 
     void addReservation(Reservation reservation) {
         reservations.add(reservation);
+        reservations.sort((r1, r2) ->
+                r1.getDate().compareTo(r2.getDate()));
     }
 
     public Reservation firstReservation() {
@@ -63,5 +61,29 @@ public class Book {
         }
 
         return count;
+    }
+
+    public String getIsbn() {
+        return isbn;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public int getYear() {
+        return year;
+    }
+
+    public List<Author> getAuthors() {
+        return Collections.unmodifiableList(authors);
+    }
+
+    public List<Copy> getCopies() {
+        return Collections.unmodifiableList(copies);
+    }
+
+    public List<Reservation> getReservations() {
+        return Collections.unmodifiableList(reservations);
     }
 }

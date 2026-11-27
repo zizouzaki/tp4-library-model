@@ -57,6 +57,18 @@ public abstract class Member {
         reservations.add(reservation);
     }
 
+    public String getMemberNumber() {
+        return memberNumber;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
     public List<Loan> getLoans() {
         return Collections.unmodifiableList(loans);
     }
@@ -65,4 +77,3 @@ public abstract class Member {
         return Collections.unmodifiableList(reservations);
     }
 }
-

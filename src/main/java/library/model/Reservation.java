@@ -17,4 +17,16 @@ public class Reservation {
         member.addReservation(this);
         book.addReservation(this);
     }
+
+    public LocalDate getDate() {
+        return date;
+    }
+
+    public Member getMember() {
+        return member;
+    }
+
+    public Book getBook() {
+        return book;
+    }
 }

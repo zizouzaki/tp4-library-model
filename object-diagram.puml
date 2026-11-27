@@ -4,18 +4,49 @@
 object "author1 : Author" as author1
 object "author2 : Author" as author2
 
-object "book : Book" as book
+object "book : Book" as book {
+    isbn = "978-9947-00-001-1"
+    title = "Introduction to Java"
+    year = 2024
+}
 
-object "copy1 : Copy" as copy1
-object "copy2 : Copy" as copy2
+object "copy1 : Copy" as copy1 {
+    inventoryNumber = "C001"
+    status = BORROWED
+}
 
-object "student : StudentMember" as student
-object "teacher : TeacherMember" as teacher
+object "copy2 : Copy" as copy2 {
+    inventoryNumber = "C002"
+    status = BORROWED
+}
 
-object "loan1 : Loan" as loan1
-object "loan2 : Loan" as loan2
+object "student : StudentMember" as student {
+    memberNumber = "M001"
+    name = "Ahmed Benali"
+    email = "ahmed@example.com"
+}
 
-object "reservation : Reservation" as reservation
+object "teacher : TeacherMember" as teacher {
+    memberNumber = "M002"
+    name = "Ali Mansouri"
+    email = "ali@example.com"
+}
+
+object "loan1 : Loan" as loan1 {
+    loanDate = 2026-11-20
+    dueDate = 2026-12-04
+    returnDate = null
+}
+
+object "loan2 : Loan" as loan2 {
+    loanDate = 2026-11-21
+    dueDate = 2026-12-05
+    returnDate = null
+}
+
+object "reservation : Reservation" as reservation {
+    date = 2026-11-22
+}
 
 author1 -- book
 author2 -- book

@@ -2,6 +2,7 @@
 package library.model;
 
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class Copy {
@@ -46,5 +47,21 @@ public class Copy {
         }
 
         status = CopyStatus.LOST;
+    }
+
+    public String getInventoryNumber() {
+        return inventoryNumber;
+    }
+
+    public CopyStatus getStatus() {
+        return status;
+    }
+
+    public Book getBook() {
+        return book;
+    }
+
+    public List<Loan> getLoans() {
+        return Collections.unmodifiableList(loans);
     }
 }

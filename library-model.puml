@@ -39,6 +39,7 @@ class Book {
   - isbn : String
   - title : String
   - year : Integer
+  + addAuthor(author : Author) : void
 }
 
 class Reservation {

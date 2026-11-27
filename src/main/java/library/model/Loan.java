@@ -28,10 +28,30 @@ public class Loan {
     }
 
     public boolean isLate(LocalDate today) {
-        return today.isAfter(dueDate);
+        return returnDate == null && today.isAfter(dueDate);
     }
 
     boolean isActive() {
         return returnDate == null;
+    }
+
+    public LocalDate getLoanDate() {
+        return loanDate;
+    }
+
+    public LocalDate getDueDate() {
+        return dueDate;
+    }
+
+    public LocalDate getReturnDate() {
+        return returnDate;
+    }
+
+    public Member getMember() {
+        return member;
+    }
+
+    public Copy getCopy() {
+        return copy;
     }
 }
