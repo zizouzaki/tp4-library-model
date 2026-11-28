@@ -44,9 +44,9 @@ class Copy {
 class Book {
   - isbn : String
   - title : String
-  - year : int
-  + firstReservation() : Reservation
-  + availableCopies() : int
+  - year : Integer
+  + addAuthor(author : Author) : void
+  + getReservations() : List<Reservation>
 }
 
 class Reservation {

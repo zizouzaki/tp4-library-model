@@ -1,4 +1,3 @@
-
 package library.model;
 
 public class TeacherMember extends Member {
@@ -14,5 +13,9 @@ public class TeacherMember extends Member {
     @Override
     public int maxLoans() {
         return 10;
+    }
+
+    public String getDepartment() {
+        return department;
     }
 }
